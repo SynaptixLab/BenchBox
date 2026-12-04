@@ -1,0 +1,13 @@
+PASS default/base: watertight, single body, dimensions [64.8 39.8 20.4] mm
+PASS default/lid: watertight, single body, dimensions [64.8 39.8  2.4] mm
+PASS compact/base: watertight, single body, dimensions [44.8 29.8 20.4] mm
+PASS compact/lid: watertight, single body, dimensions [44.8 29.8  2.4] mm
+PASS large/base: watertight, single body, dimensions [104.8  74.8  32.4] mm
+PASS large/lid: watertight, single body, dimensions [104.8  74.8   2.4] mm
+PASS solid/base: watertight, single body, dimensions [64.8 39.8 20.4] mm
+PASS solid/lid: watertight, single body, dimensions [64.8 39.8  2.4] mm
+PASS overlap: rejected (PCB post conflicts with lid boss)
+PASS oversize_vent: rejected (Vent pattern too large)
+PASS duplicate_post: rejected (PCB posts overlap)
+PASS invalid_part: rejected (Unknown part)
+PASS outside_connector: rejected (Connector outside safe wall area)
